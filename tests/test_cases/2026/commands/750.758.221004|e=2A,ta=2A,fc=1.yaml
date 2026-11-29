@@ -7,28 +7,20 @@ test_cases:
     CAMRY_TT_4_750: 27
   response: "758 2A 10 08 62 10 04 3F 40 \n758 2A 21 42 43 00 00 00 00 "
 - expected_values:
+    CAMRY_TT_1_750: 19
+    CAMRY_TT_2_750: 17
+    CAMRY_TT_3_750: 19
+    CAMRY_TT_4_750: 17
+  response: |-
+    7582A10086210043B39
+    7582A213B3900000000
+- expected_values:
     CAMRY_TT_1_750: 20
     CAMRY_TT_3_750: 21
     CAMRY_TT_4_750: 21
   response: |-
     7582A10086210043C00
     7582A213D3D00000000
-- expected_values:
-    CAMRY_TT_1_750: 20
-    CAMRY_TT_2_750: 21
-    CAMRY_TT_3_750: 21
-    CAMRY_TT_4_750: 21
-  response: |-
-    7582A10086210043C3D
-    7582A213D3D00000000
-- expected_values:
-    CAMRY_TT_1_750: 21
-    CAMRY_TT_2_750: 22
-    CAMRY_TT_3_750: 22
-    CAMRY_TT_4_750: 22
-  response: |-
-    7582A10086210043D3E
-    7582A213E3E00000000
 - expected_values:
     CAMRY_TT_1_750: 21
     CAMRY_TT_2_750: 22
