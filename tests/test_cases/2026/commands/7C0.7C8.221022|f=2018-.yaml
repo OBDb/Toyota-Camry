@@ -1,8 +1,8 @@
 command_id: 7C0.7C8.221022|f=2018-
 test_cases:
 - expected_values:
-    CAMRY_FUEL_LEVEL: 11.47
-  response: 7C805621022047B
+    CAMRY_FUEL_LEVEL: 11.25
+  response: 7C8056210220465
 - expected_values:
     CAMRY_FUEL_LEVEL: 15.36
   response: 7C8056210220600
