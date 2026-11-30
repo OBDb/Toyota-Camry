@@ -1,6 +1,9 @@
 command_id: 700.708.221F2F
 test_cases:
 - expected_values:
+    CAMRY_FLI: 10.58824
+  response: 70804621F2F1B
+- expected_values:
     CAMRY_FLI: 55.29412
   response: 70804621F2F8D
 - expected_values:
