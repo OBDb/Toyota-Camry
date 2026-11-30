@@ -4,8 +4,8 @@ test_cases:
     CAMRY_EXHAUST_VVT_ANGLE_B1: 0
   response: '708056210880000'
 - expected_values:
-    CAMRY_EXHAUST_VVT_ANGLE_B1: 24.76213
-  response: '7080562108809E8'
+    CAMRY_EXHAUST_VVT_ANGLE_B1: 12.32248
+  response: 7080562108804EE
 - expected_values:
     CAMRY_EXHAUST_VVT_ANGLE_B1: 40.56069
   response: 70805621088103A

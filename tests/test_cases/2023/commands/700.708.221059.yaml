@@ -16,6 +16,11 @@ test_cases:
     708100A6210593E6729
     70821520A6100000000
 - expected_values:
+    CAMRY_ACCEL_PEDAL: 15.4932
+  response: |-
+    708100A6210593F6828
+    70821510B4000000000
+- expected_values:
     CAMRY_ACCEL_PEDAL: 19.71855
   response: |-
     708100A621059456F28

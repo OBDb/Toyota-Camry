@@ -10,6 +10,9 @@ test_cases:
     CAMRY_EVAPORATOR_TARGET_TEMP: 5.25
   response: 7CC04614C820D
 - expected_values:
+    CAMRY_EVAPORATOR_TARGET_TEMP: 5.59
+  response: 7CC04614C822F
+- expected_values:
     CAMRY_EVAPORATOR_TARGET_TEMP: 5.6
   response: 7CC04614C8230
 - expected_values:

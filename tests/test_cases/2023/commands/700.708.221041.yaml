@@ -1,6 +1,10 @@
 command_id: 700.708.221041
 test_cases:
 - expected_values:
+    CAMRY_ECT_IGN: 58.75
+    CAMRY_ECT_INIT: 58.75
+  response: 708056210419E9E
+- expected_values:
     CAMRY_ECT_IGN: 81.25
     CAMRY_ECT_INIT: 81.25
   response: 70805621041C2C2
