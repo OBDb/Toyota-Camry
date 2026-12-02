@@ -4,6 +4,9 @@ test_cases:
     CAMRY_MASTER_CYL_TEMP: 21
   response: '7B8 05 62 10 06 65 00 '
 - expected_values:
+    CAMRY_MASTER_CYL_TEMP: 6
+  response: 7B8056210065600
+- expected_values:
     CAMRY_MASTER_CYL_TEMP: 18
   response: 7B8056210066200
 - expected_values:

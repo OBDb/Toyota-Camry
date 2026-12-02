@@ -5,6 +5,6 @@ test_cases:
     CAMRY_EWP_TARGET_VSS: 0
   response: '708056210430006'
 - expected_values:
-    CAMRY_EWP_RPM: 3775
-    CAMRY_EWP_TARGET_VSS: 3800
-  response: '708056210439897'
+    CAMRY_EWP_RPM: 5025
+    CAMRY_EWP_TARGET_VSS: 5025
+  response: 70805621043C9C9

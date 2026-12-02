@@ -4,5 +4,5 @@ test_cases:
     CAMRY_ELECTRIC_WATER_PUMP: 160
   response: '7080462282704'
 - expected_values:
-    CAMRY_ELECTRIC_WATER_PUMP: 4200
-  response: '7080462282769'
+    CAMRY_ELECTRIC_WATER_PUMP: 5040
+  response: 708046228277E

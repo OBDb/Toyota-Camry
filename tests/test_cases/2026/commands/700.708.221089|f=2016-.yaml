@@ -4,6 +4,9 @@ test_cases:
     CAMRY_EXHAUST_VVT_HOLD_LEARN_B1: 45.88766
   response: 708056210891D60
 - expected_values:
+    CAMRY_EXHAUST_VVT_HOLD_LEARN_B1: 46.48567
+  response: 708056210891DC2
+- expected_values:
     CAMRY_EXHAUST_VVT_HOLD_LEARN_B1: 47.08977
   response: '708056210891E25'
 - expected_values:
