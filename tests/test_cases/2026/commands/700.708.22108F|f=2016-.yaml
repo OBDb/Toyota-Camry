@@ -1,8 +1,8 @@
 command_id: 700.708.22108F|f=2016-
 test_cases:
 - expected_values:
-    CAMRY_EXHAUST_VVT_OVER_ADV_LEARN_B1: 91.20114
-  response: 7080562108F247B
+    CAMRY_EXHAUST_VVT_OVER_ADV_LEARN_B1: 90.93747
+  response: 7080562108F2460
 - expected_values:
     CAMRY_EXHAUST_VVT_OVER_ADV_LEARN_B1: 92.4609
   response: 7080562108F24FC
