@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     CAMRY_DIST_SINCE_BAT_DISC: 13026
   response: 7080562106C32E2
+- expected_values:
+    CAMRY_DIST_SINCE_BAT_DISC: 13134
+  response: 7080562106C334E

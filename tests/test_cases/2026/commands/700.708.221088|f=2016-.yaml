@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     CAMRY_EXHAUST_VVT_ANGLE_B1: 27.21296
   response: 708056210880AE3
+- expected_values:
+    CAMRY_EXHAUST_VVT_ANGLE_B1: 27.81834
+  response: 708056210880B21

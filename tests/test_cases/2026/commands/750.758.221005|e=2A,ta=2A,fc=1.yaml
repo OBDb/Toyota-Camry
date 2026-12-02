@@ -15,6 +15,23 @@ test_cases:
   response: "758 2A 10 0D 62 10 05 00 A7 \n758 2A 21 00 AB 00 A4 00 AB \n758 2A 22
     00 00 00 00 00 00 "
 - expected_values:
+    CAMRY_TP_1: null
+    CAMRY_TP_2: null
+    CAMRY_TP_3: null
+    CAMRY_TP_4: null
+    CAMRY_TP_5: null
+  response: |-
+    7582A100D6210050000
+    7582A21000000000000
+    7582A22000000000000
+- expected_values:
+    CAMRY_TP_3: 33.09091
+    CAMRY_TP_4: 35.27273
+  response: |-
+    7582A100D6210050000
+    7582A21000000A000A9
+    7582A22000000000000
+- expected_values:
     CAMRY_TP_3: 35.75758
   response: |-
     7582A100D6210050000
@@ -37,15 +54,6 @@ test_cases:
     7582A2100A7009F00A6
     7582A22000000000000
 - expected_values:
-    CAMRY_TP_1: 34.06061
-    CAMRY_TP_2: 35.0303
-    CAMRY_TP_3: 33.09091
-    CAMRY_TP_4: 35.0303
-  response: |-
-    7582A100D62100500A4
-    7582A2100A800A000A8
-    7582A22000000000000
-- expected_values:
     CAMRY_TP_1: 35.75758
   response: |-
     7582A100D62100500AB
@@ -55,10 +63,10 @@ test_cases:
     CAMRY_TP_1: 36.24242
     CAMRY_TP_2: 36.72727
     CAMRY_TP_3: 33.81818
-    CAMRY_TP_4: 36.24242
+    CAMRY_TP_4: 36
   response: |-
     7582A100D62100500AD
-    7582A2100AF00A300AD
+    7582A2100AF00A300AC
     7582A22000000000000
 - expected_values:
     CAMRY_TP_1: 36.72727
@@ -71,12 +79,12 @@ test_cases:
     7582A22000000000000
 - expected_values:
     CAMRY_TP_1: 36.72727
-    CAMRY_TP_2: 37.21212
+    CAMRY_TP_2: 36.9697
     CAMRY_TP_3: 34.30303
     CAMRY_TP_4: 36.72727
   response: |-
     7582A100D62100500AF
-    7582A2100B100A500AF
+    7582A2100B000A500AF
     7582A22000000000000
 - expected_values:
     CAMRY_TP_1: 39.39394
