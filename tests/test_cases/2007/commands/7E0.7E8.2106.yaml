@@ -2,8 +2,8 @@ command_id: 7E0.7E8.2106
 test_cases:
 - expected_values:
     CAMRY_MIL: 0
-    CAMRY_NUMBER_OF_EMISSION_DTC: 116
-  response: '7E803610674'
+    CAMRY_NUMBER_OF_EMISSION_DTC: 115
+  response: '7E803610673'
 - expected_values:
     CAMRY_MIL: 1
     CAMRY_NUMBER_OF_EMISSION_DTC: 10
