@@ -6,5 +6,5 @@ test_cases:
   response: '7E803610673'
 - expected_values:
     CAMRY_MIL: 1
-    CAMRY_NUMBER_OF_EMISSION_DTC: 10
-  response: 7E80361068A
+    CAMRY_NUMBER_OF_EMISSION_DTC: 11
+  response: 7E80361068B
