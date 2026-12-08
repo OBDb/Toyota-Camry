@@ -1,8 +1,8 @@
 command_id: 700.708.221F5C|f=2018-
 test_cases:
 - expected_values:
-    CAMRY_EOT_V2: 24
-  response: 70804621F5C40
+    CAMRY_EOT_V2: 22
+  response: 70804621F5C3E
 - expected_values:
     CAMRY_EOT_V2: 106
   response: 70804621F5C92
