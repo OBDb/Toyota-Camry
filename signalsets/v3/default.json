@@ -535,12 +535,12 @@
     {"id": "CAMRY_TIRE_RR_SPD", "path": "Movement", "fmt": {"bix": 16, "len": 8, "max": 326.4, "mul": 32, "div": 25, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
     {"id": "CAMRY_TIRE_RL_SPD", "path": "Movement", "fmt": {"bix": 24, "len": 8, "max": 326.4, "mul": 32, "div": 25, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "05"}, "freq": 0.5, "dbgfilter": { "to": 2010, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "05"}, "freq": 0.5, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_DECEL",   "path": "Orientation", "fmt": {          "len": 8, "max": 18.18, "min": -18.18, "mul": 36.36, "div": 255, "add": -18.18, "unit": "metersPerSecondSquared" }, "name": "Deceleration"},
     {"id": "CAMRY_DECEL_2", "path": "Orientation", "fmt": {"bix": 8, "len": 8, "max": 18.18, "min": -18.18, "mul": 36.36, "div": 255, "add": -18.18, "unit": "metersPerSecondSquared" }, "name": "Deceleration 2"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "06"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "06"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_YAW_1", "path": "Orientation", "fmt": {          "len": 8, "max": 127, "min": -128, "add": -128, "unit": "scalar" }, "name": "Yaw rate, sensor 1"},
     {"id": "CAMRY_YAW_2", "path": "Orientation", "fmt": {"bix": 8, "len": 8, "max": 127, "min": -128, "add": -128, "unit": "scalar" }, "name": "Yaw rate, sensor 2"}
@@ -549,7 +549,7 @@
   "signals": [
     {"id": "CAMRY_WHEEL_CYLINDER_PRESSURE", "path": "Tires", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Wheel cylinder pressure"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "1D"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "1D"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_RESERVOIR_WARNING_SW", "path": "ECU", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Reservoir warning"},
     {"id": "CAMRY_MAIN_IDLE_SW",         "path": "ECU", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Main idle"}
@@ -563,7 +563,7 @@
   "signals": [
     {"id": "CAMRY_VEHICLE_SPEED_7B0", "path": "Movement", "fmt": { "len": 8, "max": 326.4, "mul": 326.4, "div": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed, 7B0", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "3C"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "3C"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2012, 2014, 2015, 2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_STOP_LIGHT_RELAY", "path": "Lights", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Stop light relay"}
   ]},
@@ -582,13 +582,13 @@
     {"id": "CAMRY_RR_WHEEL_ACCELERATION", "path": "Movement", "fmt": {"bix": 16, "len": 8, "max": 199.27, "min": -200.83, "mul": 1.56906, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Rear right wheel acceleration"},
     {"id": "CAMRY_RL_WHEEL_ACCELERATION", "path": "Movement", "fmt": {"bix": 24, "len": 8, "max": 199.27, "min": -200.83, "mul": 1.56906, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Rear left wheel acceleration"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "46"}, "freq": 0.25, "dbgfilter": { "to": 2010, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "46"}, "freq": 0.25, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_ZP_DEC",  "path": "Orientation", "fmt": {           "len": 8, "max": 2.54, "min": -2.56, "div": 50,              "sign": true, "unit": "gravity" }, "name": "Zero point of deceleration"},
     {"id": "CAMRY_ZP_DEC2", "path": "Orientation", "fmt": {"bix": 8,  "len": 8, "max": 2.54, "min": -2.56, "div": 50,              "sign": true, "unit": "gravity" }, "name": "Zero point of deceleration 2"},
     {"id": "CAMRY_ZP_YAW",  "path": "Orientation", "fmt": {"bix": 16, "len": 8, "max": 127,  "min": -128,             "add": -128,               "unit": "scalar"  }, "name": "Zero point of yaw rate"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "47"}, "freq": 0.25, "dbgfilter": { "to": 2010, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "47"}, "freq": 0.25, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_LAT_G",          "path": "Orientation", "fmt": {           "len": 8,  "max": 2.54,   "min": -2.56,   "div": 50,                 "sign": true, "unit": "gravity" }, "name": "Lateral g",              "suggestedMetric": "lateralAcceleration"},
     {"id": "CAMRY_LNG_G",          "path": "Orientation", "fmt": {"bix": 8,  "len": 8,  "max": 2.54,   "min": -2.56,   "div": 50,                 "sign": true, "unit": "gravity" }, "name": "Forward and rearward g"},
@@ -604,7 +604,7 @@
   "signals": [
     {"id": "CAMRY_REGEN_COOPERATION", "path": "Battery", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Regenerative braking cooperation"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "5A"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "5A"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_TRC_TRAC_CTRL",        "path": "Control.Traction", "fmt": {           "len": 1, "max": 1, "unit": "offon" }, "name": "Traction control, status"},
     {"id": "CAMRY_TRC_TRAC_ENGINE_CTRL", "path": "Control.Traction", "fmt": {"bix": 1,  "len": 1, "max": 1, "unit": "offon" }, "name": "Traction control, engine status"},
@@ -638,7 +638,7 @@
     {"id": "CAMRY_SMC_SOLENOID_CURRENT", "path": "Battery", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "milliamps" }, "name": "Main connector solenoid current"},
     {"id": "CAMRY_SRC_SOLENOID_CURRENT", "path": "Battery", "fmt": {"bix": 40, "len": 8, "max": 255, "unit": "milliamps" }, "name": "Relay control solenoid current"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "A6"}, "freq": 60, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "A6"}, "freq": 60, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2021 },
   "signals": [
     {"id": "CAMRY_INSPECTION_MODE", "path": "ECU", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Inspection mode"}
   ]},
@@ -664,7 +664,7 @@
     {"id": "CAMRY_ACCUMULATOR_OPEN",       "path": "Engine",      "fmt": {"bix": 16, "len": 1, "max": 1, "unit": "offon" }, "name": "Accumulator open"},
     {"id": "CAMRY_HV_COMMUNICATION_OPEN",  "path": "Engine",      "fmt": {"bix": 17, "len": 1, "max": 1, "unit": "offon" }, "name": "HV communication open"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"22": "1006"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"22": "1006"}, "freq": 5, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2024, "from": 2027 },
   "signals": [
     {"id": "CAMRY_MASTER_CYL_TEMP", "path": "Engine", "fmt": { "len": 8, "max": 100, "min": -20, "add": -80, "unit": "celsius" }, "name": "Master cylinder sensor temperature"}
   ]},
@@ -745,11 +745,11 @@
     {"id": "CAMRY_SEAT_BELT_BEEP_PASSENGER", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Seat belt beep, passenger"},
     {"id": "CAMRY_SEAT_BELT_BEEP_REMINDER",  "path": "Seatbelts", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Seat belt beep, reminder"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "AC"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2012], "from": 2014 },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "AC"}, "freq": 1, "filter": { "to": 2017, "from": 2027 }, "dbgfilter": { "to": 2010, "years": [2012], "from": 2014 },
   "signals": [
     {"id": "CAMRY_REVERSE_BEEP", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "onoff" }, "name": "Reverse beep"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"22": "1021"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2021], "from": 2027 },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"22": "1021"}, "freq": 5, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2018, "years": [2021], "from": 2027 },
   "signals": [
     {"id": "CAMRY_BATTERY_VOLTAGE_7C0", "path": "Electrical", "fmt": { "len": 8, "max": 20, "div": 10, "nullmin": 0, "unit": "volts" }, "name": "B+ battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
@@ -757,7 +757,7 @@
   "signals": [
     {"id": "CAMRY_FUEL_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 655.35, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "21"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2016, 2017], "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "21"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2012, 2014, 2016, 2017], "from": 2025 },
   "signals": [
     {"id": "CAMRY_CABIN_T", "path": "Climate", "fmt": { "len": 8, "max": 57.25, "min": -6.5, "mul": 63.75, "div": 255, "add": -6.5, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
@@ -777,7 +777,7 @@
   "signals": [
     {"id": "CAMRY_T_DRIVER", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "celsius" }, "name": "Set temperature, driver side"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "3C"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2016, 2017], "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "3C"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "years": [2016, 2017], "from": 2025 },
   "signals": [
     {"id": "CAMRY_BLOWER_MOTOR_SPEED_LEVEL", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Blower motor speed level"}
   ]},
@@ -812,7 +812,7 @@
   "signals": [
     {"id": "CAMRY_EVAP_FIN_THERMISTOR", "path": "Climate", "fmt": { "len": 8, "max": 59.55, "min": -29.7, "mul": 89.25, "div": 255, "add": -29.7, "unit": "celsius" }, "name": "Evaporator fin thermistor"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "4C"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "4C"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2016, 2017], "from": 2025 },
   "signals": [
     {"id": "CAMRY_EVAPORATOR_TARGET_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "add": -327.68, "unit": "scalar" }, "name": "Evaporator target temperature"}
   ]},
@@ -957,7 +957,7 @@
   "signals": [
     {"id": "CAMRY_CC_S", "path": "Cruise control", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "24"}, "freq": 1, "dbgfilter": { "to": 2006, "from": 2012 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "24"}, "freq": 1, "filter": { "to": 2011, "from": 2017 }, "dbgfilter": { "to": 2006 },
   "signals": [
     {"id": "CAMRY_COMMUNICATION_WITH_HV",     "path": "Climate", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon"  }, "name": "Communication with HV"},
     {"id": "CAMRY_COMMUNICATION_WITH_BRAKE",  "path": "Control", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon"  }, "name": "Communication with brake"},
@@ -1112,7 +1112,7 @@
     {"id": "CAMRY_F_C_ENG_STOP_REQ",     "path": "Engine",   "fmt": {"bix": 92, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Fuel cut for engine stop request"},
     {"id": "CAMRY_IDLE_SPD_CTRL",        "path": "Engine",   "fmt": {"bix": 93, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Idle speed control learning"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "51"}, "freq": 1, "dbgfilter": { "to": 2011, "from": 2016 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "51"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2016 },
   "signals": [
     {"id": "CAMRY_ENG_START_T",       "path": "Engine",       "fmt": {            "len": 16, "max": 655350,             "mul": 10,                            "unit": "milliseconds" }, "name": "Engine starting time"},
     {"id": "CAMRY_ENG_SPD_START_OFF", "path": "Movement",     "fmt": {"bix": 16,  "len": 16, "max": 51199,              "mul": 100, "div": 128,               "unit": "rpm"          }, "name": "Engine speed, starter off"},
@@ -1165,7 +1165,7 @@
     {"id": "CAMRY_SPD_NOUT",    "path": "Engine",  "fmt": {"bix": 32, "len": 8,  "max": 12750, "mul": 50,               "unit": "rpm"   }, "name": "Output shaft speed"},
     {"id": "CAMRY_NOUT_SENS_V", "path": "Battery", "fmt": {"bix": 40, "len": 16, "max": 4.999,            "div": 13107, "unit": "volts" }, "name": "Output speed sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "82"}, "freq": 1, "dbgfilter": { "to": 2011, "from": 2016 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "82"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2016 },
   "signals": [
     {"id": "CAMRY_ATF_PAN_T", "path": "Transmission", "fmt": {           "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission temperature, pan"},
     {"id": "CAMRY_ATF_TQC_T", "path": "Transmission", "fmt": {"bix": 16, "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission temperature, torque converter"}
@@ -1176,7 +1176,7 @@
     {"id": "CAMRY_G_SENS_CALIBRATION", "path": "Engine",       "fmt": {"bix": 2, "len": 1,  "max": 1,                             "unit": "scalar" }, "name": "G sensor calibration, complete"},
     {"id": "CAMRY_G_SENS_LEARNING",    "path": "Engine",       "fmt": {"bix": 8, "len": 16, "max": 79.998, "mul": 5, "div": 4096, "unit": "volts"  }, "name": "G sensor learning value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "85"}, "freq": 1, "dbgfilter": { "to": 2011, "from": 2016 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "85"}, "freq": 1, "filter": { "to": 2006, "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2016 },
   "signals": [
     {"id": "CAMRY_GEAR_V2",                 "path": "Transmission", "fmt": {          "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear, variant"},
     {"id": "CAMRY_TORQUE_CONVERTER_LOCKUP", "path": "Transmission", "fmt": {"bix": 8, "len": 1, "max": 1,   "unit": "offon"  }, "name": "Torque converter lockup"}
@@ -1212,7 +1212,7 @@
     {"id": "CAMRY_ATF_T_V_5",  "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 215.996, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 5"},
     {"id": "CAMRY_ATF_T_V_8",  "path": "Transmission", "fmt": {"bix": 48, "len": 16, "max": 215.996, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 8"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "DA"}, "freq": 1, "dbgfilter": { "to": 2006, "from": 2010 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "DA"}, "freq": 1, "filter": { "to": 2011, "from": 2017 }, "dbgfilter": { "to": 2006, "from": 2010 },
   "signals": [
     {"id": "CAMRY_GEAR_V3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
   ]},
