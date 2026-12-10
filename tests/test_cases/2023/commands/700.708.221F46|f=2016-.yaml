@@ -1,8 +1,8 @@
 command_id: 700.708.221F46|f=2016-
 test_cases:
 - expected_values:
-    CAMRY_AMBIENT_T: 28
-  response: 70804621F4644
+    CAMRY_AMBIENT_T: 19
+  response: 70804621F463B
 - expected_values:
     CAMRY_AMBIENT_T: 51
   response: 70804621F465B
