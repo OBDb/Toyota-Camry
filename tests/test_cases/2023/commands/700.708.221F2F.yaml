@@ -4,5 +4,5 @@ test_cases:
     CAMRY_FLI: 3.13725
   response: 70804621F2F08
 - expected_values:
-    CAMRY_FLI: 92.94118
-  response: 70804621F2FED
+    CAMRY_FLI: 93.72549
+  response: 70804621F2FEF
