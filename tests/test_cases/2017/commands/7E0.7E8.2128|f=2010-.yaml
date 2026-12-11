@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2128|f=2010-
+test_cases:
+- expected_values:
+    CAMRY_ODO_7E0: 321521
+  response: 7E805612804E7F1
+- expected_values:
+    CAMRY_ODO_7E0: 321523
+  response: 7E805612804E7F3
+- expected_values:
+    CAMRY_ODO_7E0: 321525
+  response: 7E805612804E7F5
