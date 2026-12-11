@@ -1,0 +1,37 @@
+command_id: 7E0.7E8.213C
+test_cases:
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 1.742
+    CAMRY_INJ_VOL_CYL_1: 6.1562499999999999e-05
+    CAMRY_TOT_FT_1: 0
+  response: 7E807613C07B206CE80
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 2.047
+    CAMRY_INJ_VOL_CYL_1: 7.6218750000000006e-05
+    CAMRY_TOT_FT_1: -3.125
+  response: 7E807613C098707FF78
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 10.18
+    CAMRY_INJ_VOL_CYL_1: 0.00011
+    CAMRY_TOT_FT_1: 0
+  response: 7E807613C0D5127C480
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 4.371
+    CAMRY_INJ_VOL_CYL_1: 0.00035
+    CAMRY_TOT_FT_1: 0
+  response: 7E807613C2C0B111380
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 4.874
+    CAMRY_INJ_VOL_CYL_1: 0.00043
+    CAMRY_TOT_FT_1: -0.39062
+  response: 7E807613C364B130A7F
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 8.68
+    CAMRY_INJ_VOL_CYL_1: 0.00051
+    CAMRY_TOT_FT_1: 0
+  response: 7E807613C3FE021E880
+- expected_values:
+    CAMRY_INJ_DUR_CYL_1: 10.146
+    CAMRY_INJ_VOL_CYL_1: 0.00063
+    CAMRY_TOT_FT_1: 0
+  response: 7E807613C4E7F27A280
