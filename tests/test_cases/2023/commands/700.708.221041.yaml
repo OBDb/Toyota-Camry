@@ -5,6 +5,10 @@ test_cases:
     CAMRY_ECT_INIT: 27.5
   response: 708056210416C6C
 - expected_values:
+    CAMRY_ECT_IGN: 45
+    CAMRY_ECT_INIT: 45
+  response: '708056210418888'
+- expected_values:
     CAMRY_ECT_IGN: 58.75
     CAMRY_ECT_INIT: 58.75
   response: 708056210419E9E

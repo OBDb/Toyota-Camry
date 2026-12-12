@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CAMRY_BUCKLE_RS: 2
   response: '78806610402030102'
+- expected_values:
+    CAMRY_BUCKLE_RS: 2
+  response: '78806610402050202'
