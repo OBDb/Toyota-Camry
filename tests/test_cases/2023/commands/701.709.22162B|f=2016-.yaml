@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     CAMRY_ATF_THERMAL_DEGRAD_EST: 3425
   response: 7090562162B0D61
+- expected_values:
+    CAMRY_ATF_THERMAL_DEGRAD_EST: 3493
+  response: 7090562162B0DA5
