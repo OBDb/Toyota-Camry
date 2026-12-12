@@ -7,6 +7,9 @@ test_cases:
     CAMRY_SOLAR_DRIVER: 1
   response: 7CC03612401
 - expected_values:
+    CAMRY_SOLAR_DRIVER: 2
+  response: 7CC03612402
+- expected_values:
     CAMRY_SOLAR_DRIVER: 3
   response: 7CC03612403
 - expected_values:
