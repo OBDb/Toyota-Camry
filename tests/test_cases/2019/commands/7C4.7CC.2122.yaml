@@ -1,8 +1,8 @@
 command_id: 7C4.7CC.2122
 test_cases:
 - expected_values:
-    CAMRY_AAT_7C4: 33.75
-  response: 7CC036122A3
+    CAMRY_AAT_7C4: 15.9
+  response: 7CC03612270
 - expected_values:
     CAMRY_AAT_7C4: 41.8
   response: 7CC036122BA

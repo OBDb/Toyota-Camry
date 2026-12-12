@@ -2,4 +2,7 @@ command_id: 7B0.7B8.21BC
 test_cases:
 - expected_values:
     CAMRY_HAZARD_SWITCH_HISTORY: INCOMPLETE
+  response: 7B80361BC00
+- expected_values:
+    CAMRY_HAZARD_SWITCH_HISTORY: INCOMPLETE
   response: 7B80461BC0480
