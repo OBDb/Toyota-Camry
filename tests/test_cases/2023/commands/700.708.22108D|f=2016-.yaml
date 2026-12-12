@@ -13,6 +13,9 @@ test_cases:
     CAMRY_INTAKE_VVT_OVER_RET_LEARN_B1: 31.4746
   response: 7080562108D0C97
 - expected_values:
+    CAMRY_INTAKE_VVT_OVER_RET_LEARN_B1: 31.63085
+  response: 7080562108D0CA7
+- expected_values:
     CAMRY_INTAKE_VVT_OVER_RET_LEARN_B1: 31.73827
   response: 7080562108D0CB2
 - expected_values:
