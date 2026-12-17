@@ -1,8 +1,8 @@
 command_id: 7C4.7CC.2126
 test_cases:
 - expected_values:
-    CAMRY_ECT: 35.6
-  response: 7CC03612662
+    CAMRY_ECT: 27.55
+  response: 7CC0361264B
 - expected_values:
     CAMRY_ECT: 90.55
   response: 7CC036126FF
