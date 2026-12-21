@@ -9,21 +9,21 @@ test_cases:
 - expected_values:
     CAMRY_LAT_G: 0
     CAMRY_LNG_G: 0
-    CAMRY_STEERING_ANGLE: -1.5
-    CAMRY_YAW: 0
-  response: 7B80761470000807FF1
-- expected_values:
-    CAMRY_LAT_G: 0
-    CAMRY_LNG_G: 0
     CAMRY_STEERING_ANGLE: 0
     CAMRY_YAW: 0
   response: 7B80761470000808000
 - expected_values:
     CAMRY_LAT_G: 0
+    CAMRY_LNG_G: 0.02
+    CAMRY_STEERING_ANGLE: 25.5
+    CAMRY_YAW: 0
+  response: 7B807614700018080FF
+- expected_values:
+    CAMRY_LAT_G: 0
     CAMRY_LNG_G: -0.02
-    CAMRY_STEERING_ANGLE: -3
-    CAMRY_YAW: -1
-  response: 7B807614700FF7F7FE2
+    CAMRY_STEERING_ANGLE: -6
+    CAMRY_YAW: -2
+  response: 7B807614700FF7E7FC4
 - expected_values:
     CAMRY_LAT_G: 0.38
     CAMRY_LNG_G: 0
@@ -48,3 +48,9 @@ test_cases:
     CAMRY_STEERING_ANGLE: -3
     CAMRY_YAW: -1
   response: 7B8076147FF027F7FE2
+- expected_values:
+    CAMRY_LAT_G: -0.02
+    CAMRY_LNG_G: -0.24
+    CAMRY_STEERING_ANGLE: -334.5
+    CAMRY_YAW: -26
+  response: 7B8076147FFF46672EF
