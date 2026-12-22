@@ -44,6 +44,13 @@ test_cases:
     7582A21000000A700AF
     7582A22000000000000
 - expected_values:
+    CAMRY_TP_3: 36.9697
+    CAMRY_TP_4: 38.42424
+  response: |-
+    7582A100D6210050000
+    7582A21000000B000B6
+    7582A22000000000000
+- expected_values:
     CAMRY_TP_2: 36.72727
     CAMRY_TP_4: 36.48485
   response: |-
@@ -58,15 +65,6 @@ test_cases:
   response: |-
     7582A100D62100500A3
     7582A2100A7009F00A6
-    7582A22000000000000
-- expected_values:
-    CAMRY_TP_1: 39.39394
-    CAMRY_TP_2: 39.39394
-    CAMRY_TP_3: 36.9697
-    CAMRY_TP_4: 39.15152
-  response: |-
-    7582A100D62100500BA
-    7582A2100BA00B000B9
     7582A22000000000000
 - expected_values:
     CAMRY_TP_1: 40.12121
