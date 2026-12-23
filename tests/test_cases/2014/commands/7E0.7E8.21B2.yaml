@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.21B2
+test_cases:
+- expected_values:
+    CAMRY_KNOCK_ADJUST: -63.9375
+    CAMRY_KNOCK_FEEDBACK: 552.3219
+  response: |-
+    7E8100D61B200024D0A
+    7E8215C00010A600000

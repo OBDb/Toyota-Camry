@@ -1,0 +1,6 @@
+command_id: 7C4.7CC.2141
+test_cases:
+- expected_values:
+    CAMRY_AIR_MIX_SERVO_ACT_D: 95
+    CAMRY_AIR_MIX_SERVO_TARG_D: 95
+  response: 7CC0661415F5F0000
