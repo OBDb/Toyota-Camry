@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2131
+test_cases:
+- expected_values:
+    CAMRY_VALVEMATIC_CURRENT: 444.375
+  response: 7E8066131B1C0A506
+- expected_values:
+    CAMRY_VALVEMATIC_CURRENT: 445
+  response: 7E8066131B200A518

@@ -1,0 +1,47 @@
+command_id: 7E0.7E8.21E1
+test_cases:
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E8210000163F000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E821000017C2000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001902000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001A33000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001B63000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001C93000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001DC0000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E82100001EED000000
+- expected_values:
+    CAMRY_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100014805
+    7E8210000201E000000

@@ -25,11 +25,11 @@ test_cases:
     CAMRY_YAW: 0
   response: 7B80761470201808000
 - expected_values:
-    CAMRY_LAT_G: 0.04
-    CAMRY_LNG_G: -0.04
-    CAMRY_STEERING_ANGLE: 0
+    CAMRY_LAT_G: 0.06
+    CAMRY_LNG_G: -0.02
+    CAMRY_STEERING_ANGLE: 3
     CAMRY_YAW: 0
-  response: 7B807614702FE808000
+  response: 7B807614703FF80801E
 - expected_values:
     CAMRY_LAT_G: 0.16
     CAMRY_LNG_G: 0
