@@ -10,5 +10,5 @@ test_cases:
     CAMRY_FUEL_LEVEL: 40.97
   response: 7C8056210221001
 - expected_values:
-    CAMRY_FUEL_LEVEL: 48.75
-  response: 7C805621022130B
+    CAMRY_FUEL_LEVEL: 58
+  response: 7C80562102216A8
