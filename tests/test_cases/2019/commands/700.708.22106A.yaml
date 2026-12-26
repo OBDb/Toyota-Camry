@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     CAMRY_FUEL_PUMP_DUTY_RATIO: 240.73171
   response: 7080562106A0F6C
+- expected_values:
+    CAMRY_FUEL_PUMP_DUTY_RATIO: 259.81707
+  response: 7080562106A10A5
