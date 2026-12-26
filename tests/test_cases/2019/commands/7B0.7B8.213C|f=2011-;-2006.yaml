@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CAMRY_STOP_LIGHT_RELAY: 0
   response: 7B803613C00
+- expected_values:
+    CAMRY_STOP_LIGHT_RELAY: 1
+  response: 7B803613C80
