@@ -2,6 +2,9 @@ command_id: 700.708.221621
 test_cases:
 - expected_values:
     CAMRY_GEAR: 1
+  response: '708 04 62 16 21 01 '
+- expected_values:
+    CAMRY_GEAR: 1
   response: '7080462162101'
 - expected_values:
     CAMRY_GEAR: 2
