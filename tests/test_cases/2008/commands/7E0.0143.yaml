@@ -4,5 +4,5 @@ test_cases:
     LOAD_ABS: 4.70588
   response: 7E8044143000C
 - expected_values:
-    LOAD_ABS: 80
-  response: 7E804414300CC
+    LOAD_ABS: 87.05882
+  response: 7E804414300DE
