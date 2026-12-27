@@ -1,14 +1,14 @@
 command_id: 701.709.221627|f=2018-
 test_cases:
 - expected_values:
-    CAMRY_ATF_T_PAN: 29.375
-  response: '709056216274560'
+    CAMRY_ATF_T_PAN: 24.375
+  response: '709056216274060'
 - expected_values:
-    CAMRY_ATF_T_PAN: 36.875
-  response: 709056216274CE0
+    CAMRY_ATF_T_PAN: 30
+  response: '709056216274600'
 - expected_values:
-    CAMRY_ATF_T_PAN: 50
-  response: 709056216275A00
+    CAMRY_ATF_T_PAN: 31.875
+  response: '7090562162747E0'
 - expected_values:
     CAMRY_ATF_T_PAN: 103.125
   response: 709056216278F20
