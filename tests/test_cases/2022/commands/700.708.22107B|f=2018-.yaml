@@ -1,6 +1,18 @@
 command_id: 700.708.22107B|f=2018-
 test_cases:
 - expected_values:
+    CAMRY_EOT: 3
+  response: "708 10 22 62 10 7B 00 4B 07 \n708 21 70 01 00 00 7F 53 83 \n708 22 F0
+    7F CD 7F 20 80 CA \n708 23 80 5B 80 00 00 00 46 \n708 24 2B 32 32 29 29 00 00 "
+- expected_values:
+    CAMRY_EOT: 2
+  response: "708 10 22 62 10 7B 00 4B 07 \n708 21 70 01 00 00 7F 53 84 \n708 22 09
+    7F CD 7F 20 80 BE \n708 23 80 5A 80 02 00 00 44 \n708 24 2A 32 32 29 29 00 00 "
+- expected_values:
+    CAMRY_EOT: 2
+  response: "708 10 22 62 10 7B 00 4B 07 \n708 21 70 01 00 00 7F 53 84 \n708 22 3A
+    7F CD 7F 20 80 B9 \n708 23 80 60 80 02 00 00 42 \n708 24 2A 2F 2F 29 29 00 00 "
+- expected_values:
     CAMRY_EOT: 39
   response: |-
     708102262107B000000
