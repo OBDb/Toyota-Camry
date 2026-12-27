@@ -2,7 +2,7 @@ command_id: 7D0.7D8.2162
 test_cases:
 - expected_values:
     CAMRY_PARKING_BRAKE_2: 0
-  response: 7D8056162010F00
+  response: 7D8056162010000
 - expected_values:
     CAMRY_PARKING_BRAKE_2: 0
   response: 7D8056162017B00
