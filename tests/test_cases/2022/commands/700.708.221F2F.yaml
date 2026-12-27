@@ -1,11 +1,14 @@
 command_id: 700.708.221F2F
 test_cases:
 - expected_values:
+    CAMRY_FLI: 69.80392
+  response: '708 04 62 1F 2F B2 '
+- expected_values:
     CAMRY_FLI: 74.11765
   response: '708 04 62 1F 2F BD '
 - expected_values:
-    CAMRY_FLI: 77.64706
-  response: '708 04 62 1F 2F C6 '
+    CAMRY_FLI: 77.2549
+  response: '708 04 62 1F 2F C5 '
 - expected_values:
     CAMRY_FLI: 18.03922
   response: 70804621F2F2E
