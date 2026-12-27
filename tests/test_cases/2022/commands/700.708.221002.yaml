@@ -1,11 +1,11 @@
 command_id: 700.708.221002
 test_cases:
 - expected_values:
+    CAMRY_12V_V: 12.0654
+  response: '708 05 62 10 02 26 9C '
+- expected_values:
     CAMRY_12V_V: 13.92575
   response: '708 05 62 10 02 2C 90 '
-- expected_values:
-    CAMRY_12V_V: 13.99899
-  response: '708 05 62 10 02 2C CC '
 - expected_values:
     CAMRY_12V_V: 14.00387
   response: '708 05 62 10 02 2C D0 '
