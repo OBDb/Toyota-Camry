@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     CAMRY_12V_V: 13.74996
   response: 708056210022C00
+- expected_values:
+    CAMRY_12V_V: 14.09176
+  response: 708056210022D18
