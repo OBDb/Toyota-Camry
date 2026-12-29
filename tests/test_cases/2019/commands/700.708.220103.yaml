@@ -12,3 +12,7 @@ test_cases:
     CAMRY_ENG_ODO_RAW: 135168
     CAMRY_ENG_ODO_UNIT: MI
   response: '7080762010302021000'
+- expected_values:
+    CAMRY_ENG_ODO_RAW: 135439
+    CAMRY_ENG_ODO_UNIT: MI
+  response: 708076201030202110F
